@@ -1,0 +1,8 @@
+{
+  "options": [
+    "allkeys-lru",
+    "volatile-lru",
+    "noeviction"
+  ],
+  "chosen": "allkeys-lru"
+}
